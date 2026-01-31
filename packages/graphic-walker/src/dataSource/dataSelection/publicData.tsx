@@ -45,10 +45,10 @@ const PublicData: React.FC<IPublicDataProps> = ({ commonStore }) => {
                     <Radio
                         key={data.key}
                         value={data}
-                        className={({ active, checked }) =>
+                        className={({ focus, checked }) =>
                             classNames(
                                 'flex focus:outline-none border ring-ring rounded items-center justify-between p-2 m-2 cursor-pointer hover:bg-accent hover:text-accent-foreground',
-                                active ? 'ring-2 ring-offset-2' : '',
+                                focus ? 'ring-2 ring-offset-2' : '',
                                 checked ? 'bg-muted text-muted-foreground' : ''
                             )
                         }
